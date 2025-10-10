@@ -261,6 +261,8 @@ class JATOS_DPT_TO_CSV_PIPELINE:
 
 
 if __name__=="__main__":
+
+    
     
     jdp = JATOS_DPT_TO_CSV_PIPELINE(folder, "*/data.txt", "*/**/dpt-log.json")
     jdp.handle()

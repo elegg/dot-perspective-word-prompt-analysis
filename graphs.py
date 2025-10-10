@@ -5,6 +5,8 @@ import matplotlib.pyplot as plt
 file = "processed_dpt_data.csv"
 
 df = pd.read_csv(file)
+sns.set_theme(rc={'figure.figsize':(40, 10)})
+sns.set_style("white")
 
 g = sns.catplot(
     data=df,
@@ -41,13 +43,16 @@ g.set(xlabel = "Stimulus Onset Asynchrony",
         )
 
 
-g.set_ylabels("Inverse EfficiencyScore", weight='bold')
-g.set_xlabels("Stimulus Onset Asynchrony", weight='bold')
+g.set_ylabels("Inverse Efficiency Score", weight='bold')
+g.set_xlabels("Stimulus Onset\nAsynchrony", weight='bold')
 # Handle legend 
 for t in g._legend.texts:
         t.set_text(t._text[0].upper()+t._text[1:])
 
 g._legend.set_title("Condition")
+#plt.rcParams["figure.figsize"] = (30, 8)
+plt.savefig('figure_3.eps', format='eps', dpi=2400)
+plt.savefig('figure_3.jpg', format='jpg', dpi=600)
 
 plt.show()
 

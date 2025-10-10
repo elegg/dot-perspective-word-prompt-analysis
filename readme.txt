@@ -3,7 +3,7 @@
 These scripts contain the methods used to:
 
 1. Extract data from the raw files exported from JATOS and store those meeting the demographic criteria in a csv
-["jatos_data_reader.py"]
+["jatos_data_reader.py"] 
 
 2. Methods for cleaning RT and accuracy data (including excluding outliers)
 ["processing_experimental_data.py]
